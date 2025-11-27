@@ -1,4 +1,3 @@
-# 1D - ARRAY (generic variable names + double quotes)
 
 #1 Ask the user to enter the values of N items and store them in a 1D array.
 count = int(input("Enter how many items: "))
@@ -48,3 +47,4 @@ else:
 
 #8 Display the updated list.
 print("\nUpdated values:", arr)
+
